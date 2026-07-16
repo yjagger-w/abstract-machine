@@ -1,7 +1,7 @@
 CROSS_COMPILE := riscv64-unknown-elf-
 
 ARCH_H := arch/riscv.h
-AM_SRCS := minirv/npc/start.S
+AM_SRCS := minirv/npc/start.S minirv/npc/trm.c
 
 MINIRV_COMMON_FLAGS := \
   -specs=/usr/lib/picolibc/riscv64-unknown-elf/picolibc.specs \
