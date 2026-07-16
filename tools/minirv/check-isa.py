@@ -2,7 +2,10 @@
 import re
 import sys
 
-ALLOWED = {"add", "addi", "lui", "lw", "lbu", "sw", "sb", "jalr", "ebreak"}
+ALLOWED = {
+    "add", "addi", "lui", "lw", "lbu", "sw", "sb", "jalr", "ebreak",
+    "auipc", "beq", "bne", "sltiu",
+}
 INSTRUCTION = re.compile(
     r"^\s*[0-9a-fA-F]+:\s+(?:[0-9a-fA-F]{8}|"
     r"(?:[0-9a-fA-F]{2}\s+){2,4})\s+([a-zA-Z0-9_.]+)(?:\s|$)"
