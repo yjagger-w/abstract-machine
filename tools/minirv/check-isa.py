@@ -4,7 +4,7 @@ import sys
 
 ALLOWED = {
     "add", "addi", "lui", "lw", "lbu", "sw", "sb", "jalr", "ebreak",
-    "auipc", "beq", "bne", "sltiu",
+    "auipc", "beq", "bne", "sltiu", "sub",
 }
 INSTRUCTION = re.compile(
     r"^\s*[0-9a-fA-F]+:\s+(?:[0-9a-fA-F]{8}|"
